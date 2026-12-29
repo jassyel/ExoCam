@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" role="img" aria-label="ExoCam — Ultra-Low-Latency Android to Windows Camera Engine">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1B1B22" stroke-width="1" />
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0B0E" />
+      <stop offset="55%" stop-color="#111116" />
+      <stop offset="100%" stop-color="#0E121B" />
+    </linearGradient>
+    <linearGradient id="lensRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="540" rx="16" fill="url(#bg)" />
+  <rect width="1280" height="540" rx="16" fill="url(#grid)" opacity="0.65" />
+  <circle cx="960" cy="260" r="290" fill="url(#glowBlue)" />
+
+  <!-- Subtle Right Geometric X Motif -->
+  <g opacity="0.16" transform="translate(880, -30)">
+    <polygon points="80,0 165,0 390,590 305,590" fill="#272732" />
+    <polygon points="390,0 305,0 80,590 165,590" fill="#272732" />
+  </g>
+
+  <!-- Left Brand Emblem & Typography -->
+  <g transform="translate(82, 132)">
+    <!-- Minimalist Optical Lens Emblem -->
+    <rect x="0" y="0" width="84" height="84" rx="20" fill="#16161B" stroke="#2B2B36" stroke-width="1.5" />
+    <circle cx="42" cy="42" r="26" fill="#0E0E12" stroke="url(#lensRing)" stroke-width="2.6" />
+    <circle cx="42" cy="42" r="14" fill="#131926" stroke="#3B82F6" stroke-width="1.4" />
+    <circle cx="42" cy="42" r="5" fill="#22D3EE" />
+    <circle cx="49" cy="35" r="2.2" fill="#FFFFFF" opacity="0.85" />
+
+    <!-- Accent Bar -->
+    <rect x="108" y="8" width="4" height="68" rx="2" fill="#3B82F6" />
+
+    <!-- Wordmark -->
+    <text x="128" y="54" fill="#FFFFFF" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" letter-spacing="1.5">EXO<tspan fill="#9CA3B8" font-weight="600">CAM</tspan></text>
+    <text x="130" y="80" fill="#8E8E9E" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="2.8">ANDROID CAMERA2 · RUST DESKTOP ENGINE</text>
+
+    <!-- Subtitle -->
+    <text x="2" y="138" fill="#D4D4DC" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="500">Ultra-Low-Latency 60 FPS Smartphone-to-PC Camera System</text>
+    <text x="2" y="166" fill="#8C8C9A" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="14.5">Hardware MediaCodec H.264 / HEVC  ·  WebCodecs + DirectShow Virtual Camera  ·  Zero Cloud</text>
+
+    <!-- Crisp Spec Pills -->
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="154" height="34" rx="8" fill="#16161C" stroke="#292933" stroke-width="1" />
+      <circle cx="16" cy="17" r="3.5" fill="#34D399" />
+      <text x="28" y="21" fill="#ECECF0" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">1080p60 Hardware</text>
+
+      <rect x="168" y="0" width="158" height="34" rx="8" fill="#16161C" stroke="#292933" stroke-width="1" />
+      <circle cx="16" cy="17" r="3.5" fill="#3B82F6" transform="translate(168, 0)" />
+      <text x="196" y="21" fill="#ECECF0" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Wi-Fi LAN &amp; USB</text>
+
+      <rect x="340" y="0" width="174" height="34" rx="8" fill="#16161C" stroke="#292933" stroke-width="1" />
+      <circle cx="16" cy="17" r="3.5" fill="#22D3EE" transform="translate(340, 0)" />
+      <text x="368" y="21" fill="#ECECF0" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">ExoCast &amp; OBS Ready</text>
+    </g>
+  </g>
+
+  <!-- Right Stylized Hardware Bridge Visual (Android Phone -> Stream -> Windows Studio) -->
+  <g transform="translate(770, 126)">
+    <!-- Android Device Card -->
+    <rect x="0" y="34" width="128" height="222" rx="20" fill="#16161B" stroke="#30303C" stroke-width="1.5" />
+    <rect x="10" y="48" width="108" height="194" rx="12" fill="#0F1015" stroke="#22222C" stroke-width="1" />
+    <!-- Camera Lens UI inside phone -->
+    <circle cx="64" cy="126" r="30" fill="#141822" stroke="#3B82F6" stroke-width="1.5" />
+    <circle cx="64" cy="126" r="14" fill="#1E293B" stroke="#22D3EE" stroke-width="1.5" />
+    <circle cx="64" cy="126" r="4" fill="#22D3EE" />
+    <rect x="26" y="180" width="76" height="22" rx="6" fill="#1C2942" stroke="#3B82F6" stroke-width="1" />
+    <text x="64" y="195" text-anchor="middle" fill="#93C5FD" font-family="Inter, sans-serif" font-size="10" font-weight="700">STREAMING</text>
+    <text x="64" y="224" text-anchor="middle" fill="#7A7A88" font-family="Consolas, monospace" font-size="10">H.264 · 60 FPS</text>
+
+    <!-- Signal Beam -->
+    <line x1="138" y1="145" x2="212" y2="145" stroke="url(#beam)" stroke-width="2.5" stroke-dasharray="6 5" />
+    <polygon points="212,139 224,145 212,151" fill="#34D399" />
+    <rect x="143" y="114" width="70" height="20" rx="5" fill="#16161C" stroke="#2A2A35" stroke-width="1" />
+    <text x="178" y="128" text-anchor="middle" fill="#A4A4AE" font-family="Consolas, monospace" font-size="10">TCP_NODELAY</text>
+
+    <!-- Windows PC Receiver Card -->
+    <rect x="232" y="16" width="224" height="258" rx="14" fill="#16161B" stroke="#30303C" stroke-width="1.5" />
+    <rect x="246" y="34" width="196" height="114" rx="8" fill="#0E1016" stroke="#252530" stroke-width="1" />
+    <!-- Viewport crosshairs -->
+    <line x1="262" y1="50" x2="276" y2="50" stroke="#3B82F6" stroke-width="1.5" />
+    <line x1="262" y1="50" x2="262" y2="64" stroke="#3B82F6" stroke-width="1.5" />
+    <line x1="426" y1="132" x2="412" y2="132" stroke="#3B82F6" stroke-width="1.5" />
+    <line x1="426" y1="132" x2="426" y2="118" stroke="#3B82F6" stroke-width="1.5" />
+    <text x="344" y="88" text-anchor="middle" fill="#ECECF0" font-family="Inter, sans-serif" font-size="13" font-weight="700">1920 × 1080</text>
+    <text x="344" y="108" text-anchor="middle" fill="#34D399" font-family="Consolas, monospace" font-size="11">LIVE · 60.0 FPS</text>
+
+    <!-- Dual Output Badges inside PC Card -->
+    <rect x="246" y="162" width="196" height="42" rx="7" fill="#111115" stroke="#252530" stroke-width="1" />
+    <circle cx="264" cy="183" r="4" fill="#22D3EE" />
+    <text x="278" y="180" fill="#ECECF0" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">WebCodecs Source</text>
+    <text x="278" y="195" fill="#7A7A88" font-family="Consolas, monospace" font-size="10">ExoCast / OBS Browser</text>
+
+    <rect x="246" y="214" width="196" height="42" rx="7" fill="#111115" stroke="#252530" stroke-width="1" />
+    <circle cx="264" cy="235" r="4" fill="#3B82F6" />
+    <text x="278" y="232" fill="#ECECF0" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Virtual Camera</text>
+    <text x="278" y="247" fill="#7A7A88" font-family="Consolas, monospace" font-size="10">DirectShow 32/64-bit</text>
+  </g>
+</svg>

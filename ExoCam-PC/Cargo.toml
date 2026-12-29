@@ -1,0 +1,10 @@
+[package]
+name = "exocam"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+openh264 = "0.6"
+image = { version = "0.25", default-features = false, features = ["png"] }

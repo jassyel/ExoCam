@@ -1,0 +1,25 @@
+ExoCam — Third-Party Software Notices
+=====================================
+
+ExoCam uses the following third-party open-source libraries and components,
+each subject to its respective license:
+
+1. eframe / egui
+   License: MIT / Apache-2.0
+   Source:  https://github.com/emilk/egui
+
+2. openh264-rs / Cisco OpenH264
+   License: BSD-2-Clause
+   Source:  https://github.com/ralfbiedert/openh264-rs
+
+3. image-rs
+   License: MIT / Apache-2.0
+   Source:  https://github.com/image-rs/image
+
+4. AndroidX & Jetpack Compose
+   License: Apache-2.0
+   Source:  https://developer.android.com/jetpack
+
+5. UnityCapture DirectShow Virtual Camera Filter (UnityCaptureFilter32/64.dll)
+   License: MIT
+   Source:  https://github.com/schellingb/UnityCapture

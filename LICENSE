@@ -1,0 +1,29 @@
+ExoCam — Proprietary Source-Available License
+Copyright (c) 2026 ExoLive / Jassyel. All rights reserved.
+
+1. OWNERSHIP
+ExoCam (including ExoCam-Android, ExoCam-PC, source code, compiled binaries,
+protocol definitions, user interface, graphics, and brand assets) is proprietary
+software owned exclusively by ExoLive / Jassyel.
+
+2. PERMITTED USE
+Permission is granted to view this repository, compile ExoCam for personal
+non-redistributed use, and run official binaries for personal or commercial
+content creation, live streaming, and video conferencing.
+
+3. RESTRICTIONS
+Without prior written authorization from ExoLive / Jassyel, you may NOT:
+- Redistribute, mirror, resell, rent, lease, or sublicense ExoCam or modified
+  builds of ExoCam in binary or source form.
+- Rebrand, repackage, or publish ExoCam under a different product name, app
+  store listing, website, or competing service.
+- Remove copyright notices, brand marks, or third-party attributions.
+
+4. THIRD-PARTY COMPONENTS
+ExoCam incorporates third-party open-source components documented in
+THIRD_PARTY_NOTICES.txt, each governed by its respective license.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

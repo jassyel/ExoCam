@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-label="ExoCam — Dual Output Modes and Live Hardware Telemetry">
+  <defs>
+    <pattern id="dots2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#22222A" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="460" rx="16" fill="#0E0E11" />
+  <rect width="1280" height="460" rx="16" fill="url(#dots2)" opacity="0.6" />
+
+  <text x="640" y="52" text-anchor="middle" fill="#A4A4AE" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" letter-spacing="3.2">DUAL OUTPUT MODES &amp; REAL-TIME TELEMETRY</text>
+
+  <!-- Left Panel: Output Modes -->
+  <g transform="translate(56, 86)">
+    <rect width="564" height="322" rx="14" fill="#161619" stroke="#27272F" stroke-width="1.5" />
+    <text x="28" y="42" fill="#ECECF0" font-family="Inter, sans-serif" font-size="16" font-weight="700">Selectable Output Pipelines</text>
+    <text x="28" y="62" fill="#8C8C98" font-family="Inter, sans-serif" font-size="12.5">Switch dynamically between WebCodecs, Virtual Camera, or simultaneous Both</text>
+
+    <!-- Mode 1 -->
+    <rect x="28" y="84" width="508" height="68" rx="9" fill="#111114" stroke="#2A4474" stroke-width="1.2" />
+    <circle cx="48" cy="118" r="5" fill="#22D3EE" />
+    <text x="66" y="112" fill="#ECECF0" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">WebCodecs Hardware Decoder (Recommended for Broadcast)</text>
+    <text x="66" y="133" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11.5">Zero-buffer browser source at http://127.0.0.1:&lt;port&gt; for ExoCast &amp; OBS Studio</text>
+
+    <!-- Mode 2 -->
+    <rect x="28" y="164" width="508" height="68" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <circle cx="48" cy="198" r="5" fill="#3B82F6" />
+    <text x="66" y="192" fill="#ECECF0" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">DirectShow Virtual Camera (32-bit &amp; 64-bit)</text>
+    <text x="66" y="213" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11.5">OpenH264 decode to shared-memory webcam for Discord, Zoom, Meet &amp; Teams</text>
+
+    <!-- Mode 3 -->
+    <rect x="28" y="244" width="508" height="56" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <circle cx="48" cy="272" r="5" fill="#34D399" />
+    <text x="66" y="268" fill="#ECECF0" font-family="Inter, sans-serif" font-size="13" font-weight="600">Simultaneous Dual Mode + Native ExoCast NVDEC</text>
+    <text x="66" y="286" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11.5">Drive both pipelines concurrently or stream directly into ExoCast NV12</text>
+  </g>
+
+  <!-- Right Panel: Live Telemetry Dashboard -->
+  <g transform="translate(660, 86)">
+    <rect width="564" height="322" rx="14" fill="#161619" stroke="#27272F" stroke-width="1.5" />
+    <text x="28" y="42" fill="#ECECF0" font-family="Inter, sans-serif" font-size="16" font-weight="700">Hardware Telemetry &amp; Remote Control</text>
+    <text x="28" y="62" fill="#8C8C98" font-family="Inter, sans-serif" font-size="12.5">Monitor phone thermals, battery, bitrate, and host GPU load from desktop</text>
+
+    <!-- 4 Telemetry Metric Cards -->
+    <rect x="28" y="84" width="246" height="82" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <text x="44" y="108" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1">STREAM OUTPUT</text>
+    <text x="44" y="140" fill="#ECECF0" font-family="Consolas, monospace" font-size="22" font-weight="700">60.0 FPS</text>
+    <text x="166" y="140" fill="#34D399" font-family="Consolas, monospace" font-size="12.5">12.4 Mbps</text>
+
+    <rect x="290" y="84" width="246" height="82" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <text x="306" y="108" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1">PHONE THERMALS</text>
+    <text x="306" y="140" fill="#ECECF0" font-family="Consolas, monospace" font-size="22" font-weight="700">36.4 °C</text>
+    <text x="424" y="140" fill="#22D3EE" font-family="Consolas, monospace" font-size="12.5">94% AC</text>
+
+    <rect x="28" y="180" width="246" height="82" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <text x="44" y="204" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1">HOST WORKSTATION</text>
+    <text x="44" y="236" fill="#ECECF0" font-family="Consolas, monospace" font-size="19" font-weight="700">CPU 2% · GPU 4%</text>
+
+    <rect x="290" y="180" width="246" height="82" rx="9" fill="#111114" stroke="#25252E" stroke-width="1" />
+    <text x="306" y="204" fill="#8C8C9A" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="1">REMOTE COMMANDS</text>
+    <text x="306" y="236" fill="#93C5FD" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">Lens · Torch · Focus · Bitrate</text>
+
+    <!-- Bottom Strip -->
+    <text x="28" y="294" fill="#7C7C8A" font-family="Inter, sans-serif" font-size="11.5">Auto-reconnecting TCP stream  ·  Zero cloud accounts  ·  Instant LAN beacon pairing</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+# Rust build artifacts
+ExoCam-PC/target/
+**/*.rs.bk
+
+# Android / Gradle build artifacts & local SDK paths
+ExoCam-Android/.gradle/
+ExoCam-Android/.kotlin/
+ExoCam-Android/build/
+ExoCam-Android/app/build/
+ExoCam-Android/local.properties
+ExoCam-Android/.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Prebuilt root executables & temporary files
+/*.exe
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
